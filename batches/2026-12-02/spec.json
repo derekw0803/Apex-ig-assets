@@ -1,0 +1,55 @@
+{
+  "batch": "2026-12-02",
+  "account": "17841442290665242",
+  "posts": [
+    {
+      "id": 1,
+      "slot_et": "2026-12-03T06:45",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "Mobility | Men over 40", "t": "3 drills to do before every lift", "s": ["5 minutes. No equipment."]},
+        {"v": "tip", "kicker": "Mobility | Men over 40", "t": "1. 90/90 hip switches", "s": ["Sit with both knees bent to 90°", "Rotate your knees side to side, chest tall", "8–10 slow reps each side"]},
+        {"v": "tip", "kicker": "Mobility | Men over 40", "t": "2. Open-book rotations", "s": ["Lie on your side, knees bent", "Open the top arm back and follow it with your eyes", "8 slow reps each side"]},
+        {"v": "tip", "kicker": "Mobility | Men over 40", "t": "3. Wall slides", "s": ["Back and forearms against a wall", "Slide your arms up without arching your back", "10 controlled reps"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Want a plan built for your body?", "s": ["Coaching for men 40+, online and in NYC."]}
+      ],
+      "alt": "Carousel: three pre-lift mobility drills for men over 40 - 90/90 hip switches, open-book rotations, and wall slides.",
+      "caption": "Most guys over 40 skip the warm-up, then wonder why the hips and shoulders complain.\n\nThese 3 drills take about 5 minutes and need zero equipment. Do them before your next lift.\n\nSave this for your next session.\n\nThis is general fitness info, not medical advice. Stop if anything hurts, and check with your doctor about pain or health conditions.\n\nWant a plan built around your body and schedule? DM \"APEX\" to start.\n\n#over40fitness #mensfitness #strengthtraining #mobility #nycfitness #personaltrainernyc #fitnessover40"
+    },
+    {
+      "id": 2,
+      "slot_et": "2026-12-05T08:43",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Apex Fitness NYC", "t": "Strength has no age limit.", "s": ["Resistance training builds muscle, supports bone health, and improves balance at any age.", "Start where you are. Build from there."]}
+      ],
+      "alt": "Text graphic: Strength has no age limit. Resistance training builds muscle, supports bone health and improves balance at any age.",
+      "caption": "Strength has no age limit.\n\nResistance training builds muscle, supports bone health, and improves balance at any age. You don't need to train like you're 25. You need a plan that fits your body now and gets you stronger from here.\n\nStart where you are. Build from there.\n\nReady to start? DM \"APEX\".\n\n#strengthhasnoagelimit #over40fitness #mensfitness #nycfitness #strengthtraining #personaltrainernyc #healthyaging"
+    },
+    {
+      "id": 3,
+      "slot_et": "2026-12-07T12:15",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "Holiday week plan", "t": "The 20-minute strength session for busy weeks", "s": ["3 moves. 3 rounds. Done."]},
+        {"v": "tip", "kicker": "Holiday week plan", "t": "How it works", "s": ["Do 3 rounds of the 3 moves", "Rest 60–90 seconds between rounds", "Choose weights that leave about 2 reps in the tank"]},
+        {"v": "tip", "kicker": "Holiday week plan", "t": "1. Goblet squat", "s": ["10 reps", "Hold a dumbbell at your chest", "Sit down between your hips, chest tall"]},
+        {"v": "tip", "kicker": "Holiday week plan", "t": "2. Incline push-up", "s": ["8–12 reps", "Hands on a counter or bench to scale it", "Keep your body in one straight line"]},
+        {"v": "tip", "kicker": "Holiday week plan", "t": "3. One-arm row", "s": ["10 reps each side", "One hand on a bench, back flat", "Pull your elbow toward your hip"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Short on time? Do this instead of nothing.", "s": ["Want a full plan? We build it around your schedule."]}
+      ],
+      "alt": "Carousel: a 20-minute three-exercise strength workout - goblet squat, incline push-up, one-arm row - for busy holiday weeks.",
+      "caption": "Holiday weeks wreck routines. A short session you actually do beats a perfect one you skip.\n\n3 moves, 3 rounds, about 20 minutes: goblet squat, incline push-up, one-arm row. Rest 60-90 seconds between rounds and leave about 2 reps in the tank.\n\nSave it for the week your schedule falls apart.\n\nThis is general fitness info, not medical advice. Check with your doctor first if you have pain or a health condition.\n\nWant a full plan built around your schedule? DM \"APEX\".\n\n#over40fitness #mensfitness #homeworkout #strengthtraining #nycfitness #quickworkout #personaltrainernyc"
+    },
+    {
+      "id": 4,
+      "slot_et": "2026-12-08T18:47",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Quick poll", "t": "What's your biggest training obstacle?", "s": ["1  Time", "2  Joints that complain", "3  Not sure what to do", "Comment 1, 2, or 3."]}
+      ],
+      "alt": "Poll graphic: What is your biggest training obstacle? 1 Time, 2 Joints that complain, 3 Not sure what to do. Comment 1, 2, or 3.",
+      "caption": "Be honest: what gets in the way of your training the most?\n\n1 - Time\n2 - Joints that complain\n3 - Not sure what to do\n\nComment 1, 2, or 3 and I'll point you to the fix.\n\n#over40fitness #mensfitness #strengthtraining #nycfitness #fitnessmotivation #personaltrainernyc"
+    }
+  ]
+}
