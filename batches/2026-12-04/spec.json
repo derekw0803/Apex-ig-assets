@@ -1,0 +1,55 @@
+{
+  "batch": "2026-12-04",
+  "account": "17841442290665242",
+  "posts": [
+    {
+      "id": 1,
+      "slot_et": "2026-12-10T06:45",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "Training basics | Men over 40", "t": "4 training rules that never expire", "s": ["Simple. Proven. Worth saving."]},
+        {"v": "tip", "kicker": "Rule 1", "t": "1. Progress a little", "s": ["Add a rep or a small bit of weight", "Small steps add up over months", "Boring beats reckless"]},
+        {"v": "tip", "kicker": "Rule 2", "t": "2. Form before load", "s": ["Own the movement first", "Slow down the lowering phase", "Add weight only when it's smooth"]},
+        {"v": "tip", "kicker": "Rule 3", "t": "3. Show up weekly", "s": ["Pick days you can actually keep", "Two good sessions beat none", "Protect them like meetings"]},
+        {"v": "tip", "kicker": "Rule 4", "t": "4. Respect recovery", "s": ["Sleep, food and rest days matter", "Leave a couple of reps in the tank", "Train again tomorrow, not harder today"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Want a plan built for you?", "s": ["Coaching for men 40+, online and in NYC."]}
+      ],
+      "alt": "Carousel: four training rules for men over 40 - progress a little, form before load, show up weekly, respect recovery.",
+      "caption": "Want to train smarter after 40? Start with the rules that never go out of style.\n\n1. Progress a little at a time.\n2. Form before load.\n3. Show up every week, on days you can actually keep.\n4. Respect recovery: sleep, food, rest days.\n\nNone of it is flashy. All of it works when you stay consistent.\n\nSave this and send it to the training partner who needs it.\n\nThis is general fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant a plan built around your body and schedule? DM \"APEX\" to start.\n\n#over40fitness #mensfitness #strengthtraining #fitnesstips #nycfitness #personaltrainernyc #strengthhasnoagelimit"
+    },
+    {
+      "id": 2,
+      "slot_et": "2026-12-12T08:43",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "How-to | Technique", "t": "How to hip hinge with a dumbbell", "s": ["The move behind every good deadlift."]},
+        {"v": "tip", "kicker": "Step 1", "t": "1. Set your stance", "s": ["Feet hip-width apart", "Dumbbell in front of your thighs", "Soft bend in the knees"]},
+        {"v": "tip", "kicker": "Step 2", "t": "2. Push hips back", "s": ["Hips travel back, like closing a door", "Chest stays proud, back flat", "Dumbbell slides down your legs"]},
+        {"v": "tip", "kicker": "Step 3", "t": "3. Stand tall", "s": ["Drive your feet into the floor", "Squeeze glutes at the top", "Don't lean back past vertical"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Want us to check your form?", "s": ["DM APEX. General fitness info, not medical advice. Check with your doctor if you have pain or a health condition."]}
+      ],
+      "alt": "Carousel: how to do a dumbbell hip hinge in three steps - set your stance, push your hips back, stand tall.",
+      "caption": "The hip hinge is the foundation of deadlifts, swings and picking things up without a fuss.\n\nHere's the simple version:\n1. Feet hip-width, dumbbell in front of your thighs, soft knees.\n2. Push your hips back with a flat back while the dumbbell slides down your legs.\n3. Drive the floor away and stand tall. Squeeze your glutes at the top.\n\nStart light. Do 8-10 slow reps and focus on feel, not weight.\n\nSave it for your next lower-body day.\n\nGeneral fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant someone to check your form? DM \"APEX\".\n\n#over40fitness #mensfitness #deadlift #hiphinge #strengthtraining #nycfitness #personaltrainernyc"
+    },
+    {
+      "id": 3,
+      "slot_et": "2026-12-14T12:15",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Apex Fitness NYC", "t": "Show up. Lift. Repeat.", "s": ["Strength is built one session at a time.", "Strength has no age limit."]}
+      ],
+      "alt": "Text graphic: Show up. Lift. Repeat. Strength is built one session at a time. Strength has no age limit.",
+      "caption": "Show up. Lift. Repeat.\n\nNobody builds strength in one big heroic workout. It comes from ordinary sessions stacked up week after week.\n\nIf you've been on and off, this is your sign to book the next session and keep it.\n\nStrength has no age limit.\n\nReady to start? DM \"APEX\".\n\n#strengthhasnoagelimit #over40fitness #mensfitness #fitnessmotivation #nycfitness #strengthtraining #personaltrainernyc"
+    },
+    {
+      "id": 4,
+      "slot_et": "2026-12-15T18:47",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Quick poll", "t": "Best time to train?", "s": ["1  Early morning", "2  Lunch break", "3  After work", "Comment 1, 2, or 3."]}
+      ],
+      "alt": "Poll graphic: Best time to train? 1 Early morning, 2 Lunch break, 3 After work. Comment 1, 2, or 3.",
+      "caption": "Let's settle it: when do you train best?\n\n1 - Early morning\n2 - Lunch break\n3 - After work\n\nComment 1, 2, or 3. The best time is the one you'll actually keep.\n\nNot sure how to fit training into your week? DM \"APEX\".\n\n#over40fitness #mensfitness #strengthtraining #nycfitness #fitnessmotivation #personaltrainernyc"
+    }
+  ]
+}
