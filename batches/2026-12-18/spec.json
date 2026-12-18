@@ -1,0 +1,56 @@
+{
+  "batch": "2026-12-18",
+  "account": "17841442290665242",
+  "posts": [
+    {
+      "id": 1,
+      "slot_et": "2026-12-24T06:45",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "Training basics | Men over 40", "t": "Progressive overload, explained", "s": ["The simple idea behind getting stronger."]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "What it means", "s": ["Ask a little more of your body over time", "Not a lot more. A little more", "Your body adapts to what you repeat"]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "Simple ways to progress", "s": ["Add a rep or two", "Add a small amount of weight", "Add a set or slow the tempo"]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "Pick one at a time", "s": ["Change one variable per session", "Keep clean form every rep", "If form slips, stay put"]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "Track it", "s": ["Write down weight and reps", "Beat last week by a little", "Progress you can see keeps you going"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Want your progress planned for you?", "s": ["Coaching for men 40+, online and in NYC."]}
+      ],
+      "alt": "Carousel: progressive overload explained for men over 40 - what it means, ways to progress, change one thing at a time, and track your training.",
+      "caption": "Want to keep getting stronger after 40? Learn this one idea: progressive overload.\n\nIt just means asking a little more of your body over time. Add a rep or two, a small bump in weight, an extra set, or a slower tempo. Change one thing at a time, keep your form clean, and write it down so you can beat last week.\n\nSave this for your next session.\n\nGeneral fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant a plan that builds progress in for you? DM \"APEX\".\n\n#over40fitness #mensfitness #strengthtraining #progressiveoverload #nycfitness #personaltrainernyc #fitnessover40"
+    },
+    {
+      "id": 2,
+      "slot_et": "2026-12-26T08:43",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "How-to | Technique", "t": "How to do a split squat", "s": ["A simple leg and balance builder."]},
+        {"v": "tip", "kicker": "How-to | Split squat", "t": "1. Set your stance", "s": ["One foot forward, one foot back", "Stand tall, feet hip-width apart", "Hold a wall or rack if you need balance"]},
+        {"v": "tip", "kicker": "How-to | Split squat", "t": "2. Lower with control", "s": ["Drop straight down, not forward", "Front foot stays flat", "Stop where you feel strong"]},
+        {"v": "tip", "kicker": "How-to | Split squat", "t": "3. Drive up", "s": ["Push through the whole front foot", "Keep your chest tall", "6 to 10 reps each side"]},
+        {"v": "tip", "kicker": "How-to | Split squat", "t": "Make it easier or harder", "s": ["Easier: shorter range, hold support", "Harder: add dumbbells", "Go slow on the way down"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Want form feedback from a coach?", "s": ["General fitness info, not medical advice. Check with your doctor if you have pain or a health condition."]}
+      ],
+      "alt": "Carousel: how to do a split squat - set your stance, lower with control, drive up, and ways to make it easier or harder.",
+      "caption": "The split squat builds legs and balance without needing heavy weight.\n\n1. Set a staggered stance, one foot forward and one back.\n2. Lower straight down with control, front foot flat.\n3. Drive up through the whole front foot with your chest tall.\n\nStart with 6 to 10 reps each side. Hold a wall for balance, or add dumbbells when it feels easy.\n\nSave this for leg day.\n\nGeneral fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant a coach to check your form? DM \"APEX\".\n\n#over40fitness #mensfitness #legday #splitsquat #strengthtraining #nycfitness #personaltrainernyc"
+    },
+    {
+      "id": 3,
+      "slot_et": "2026-12-28T12:15",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Apex Fitness NYC", "t": "Consistency beats intensity.", "s": ["The best plan is the one you can repeat.", "Show up. Build from there."]}
+      ],
+      "alt": "Text graphic: Consistency beats intensity. The best plan is the one you can repeat. Show up. Build from there.",
+      "caption": "Consistency beats intensity.\n\nYou don't need to go all out every session. You need a plan you can repeat week after week, one that fits your schedule and your body right now.\n\nShow up. Build from there.\n\nReady to build a routine that sticks? DM \"APEX\".\n\n#strengthhasnoagelimit #over40fitness #mensfitness #nycfitness #consistency #personaltrainernyc #strengthtraining"
+    },
+    {
+      "id": 4,
+      "slot_et": "2026-12-29T18:47",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Quick poll", "t": "Your main goal for 2027?", "s": ["1  Get stronger", "2  Lose fat", "3  More energy", "4  Move better", "Comment 1, 2, 3, or 4."]}
+      ],
+      "alt": "Poll graphic: What is your main goal for 2027? 1 Get stronger, 2 Lose fat, 3 More energy, 4 Move better. Comment 1, 2, 3, or 4.",
+      "caption": "New year is close. What's your main fitness goal for 2027?\n\n1 - Get stronger\n2 - Lose fat\n3 - More energy\n4 - Move better\n\nComment 1, 2, 3, or 4 and I'll share a starting point for it.\n\n#over40fitness #mensfitness #newyeargoals #strengthtraining #nycfitness #personaltrainernyc"
+    }
+  ]
+}
