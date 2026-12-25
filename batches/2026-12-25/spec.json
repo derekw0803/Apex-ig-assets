@@ -1,0 +1,56 @@
+{
+  "batch": "2026-12-25",
+  "account": "17841442290665242",
+  "posts": [
+    {
+      "id": 1,
+      "slot_et": "2026-12-31T06:45",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "Training basics | Men over 40", "t": "Warm-up sets, explained", "s": ["The smart way to start a heavy lift."]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "What they are", "s": ["Lighter sets before your working weight", "They rehearse the movement", "They are not a workout in themselves"]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "A simple ramp", "s": ["Set 1: an empty bar or light weight", "Set 2: about half your working weight", "Set 3: a bit heavier, then start your work"]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "Keep it easy", "s": ["Few reps on each warm-up set", "Stop well short of tired", "Save your energy for the real sets"]},
+        {"v": "tip", "kicker": "Training basics | Men over 40", "t": "Use them to check in", "s": ["Notice how the movement feels today", "Adjust your plan if something is off", "Stop if anything hurts"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Want a plan built for you?", "s": ["Coaching for men 40+, online and in NYC."]}
+      ],
+      "alt": "Carousel: warm-up sets explained for men over 40 - what they are, a simple ramp of three lighter sets, keeping them easy, and using them to check in before a heavy lift.",
+      "caption": "Jumping straight to your heavy weight is a rough way to start a lift.\n\nWarm-up sets fix that. They are lighter sets you do before your working weight, so you can rehearse the movement and see how your body feels today.\n\nA simple ramp: a light set, then a set at about half your working weight, then a slightly heavier one. Keep the reps low and stop well short of tired.\n\nSave this for your next lift.\n\nGeneral fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant a plan built around your body and schedule? DM \"APEX\".\n\n#over40fitness #mensfitness #strengthtraining #warmup #nycfitness #personaltrainernyc #fitnessover40"
+    },
+    {
+      "id": 2,
+      "slot_et": "2027-01-02T08:43",
+      "type": "carousel",
+      "slides": [
+        {"v": "cover", "kicker": "How-to | Men over 40", "t": "How to do a farmer's carry", "s": ["Simple. Tough. Great for grip and posture."]},
+        {"v": "tip", "kicker": "How-to | Men over 40", "t": "1. Pick your weight", "s": ["A dumbbell or kettlebell in each hand", "Start lighter than you think", "You should walk tall the whole way"]},
+        {"v": "tip", "kicker": "How-to | Men over 40", "t": "2. Set up tall", "s": ["Stand tall, shoulders down and back", "Brace your core", "Arms hang straight at your sides"]},
+        {"v": "tip", "kicker": "How-to | Men over 40", "t": "3. Walk with control", "s": ["Short, steady steps", "Do not lean or let the weights swing", "Walk 20 to 40 steps"]},
+        {"v": "tip", "kicker": "How-to | Men over 40", "t": "4. Set down and repeat", "s": ["Bend your knees to lower the weights", "Rest, then go again", "Try 3 rounds"]},
+        {"v": "cta", "kicker": "Apex Fitness NYC", "t": "Want a coach to check your form?", "s": ["Coaching for men 40+, online and in NYC."]}
+      ],
+      "alt": "Carousel: how to do a farmer's carry - pick a manageable weight, stand tall, walk with short steady steps, then set down and repeat for 3 rounds.",
+      "caption": "The farmer's carry is one of the simplest strength moves there is: pick up something heavy and walk.\n\n1. Pick a weight you can carry without leaning.\n2. Stand tall, shoulders down and back, core braced.\n3. Walk 20 to 40 short, steady steps.\n4. Bend your knees to set the weights down, rest, and go again for about 3 rounds.\n\nSave this for your next session.\n\nGeneral fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant a coach to check your form? DM \"APEX\".\n\n#over40fitness #mensfitness #farmerscarry #strengthtraining #gripstrength #nycfitness #personaltrainernyc"
+    },
+    {
+      "id": 3,
+      "slot_et": "2027-01-04T12:15",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Apex Fitness NYC", "t": "Start small. Keep going.", "s": ["The best plan is the one you are still following in March.", "Strength has no age limit."]}
+      ],
+      "alt": "Text graphic: Start small. Keep going. The best plan is the one you are still following in March. Strength has no age limit.",
+      "caption": "Start small. Keep going.\n\nYou don't need a dramatic reset. You need a plan you can repeat, one that fits your schedule and your body right now. The best plan is the one you are still following in March.\n\nStrength has no age limit.\n\nReady to build a routine that sticks? DM \"APEX\".\n\n#strengthhasnoagelimit #over40fitness #mensfitness #nycfitness #consistency #personaltrainernyc #strengthtraining"
+    },
+    {
+      "id": 4,
+      "slot_et": "2027-01-05T18:47",
+      "type": "image",
+      "slides": [
+        {"v": "single", "kicker": "Quick poll", "t": "Which lift do you want to master?", "s": ["1  Squat", "2  Deadlift or hinge", "3  Press", "4  Pull or row", "Comment 1, 2, 3, or 4."]}
+      ],
+      "alt": "Poll graphic: Which lift do you want to master? 1 Squat, 2 Deadlift or hinge, 3 Press, 4 Pull or row. Comment 1, 2, 3, or 4.",
+      "caption": "Pick one: which lift do you most want to get better at this year?\n\n1 - Squat\n2 - Deadlift or hinge\n3 - Press\n4 - Pull or row\n\nComment 1, 2, 3, or 4 and I'll share a starting point for it.\n\n#over40fitness #mensfitness #strengthtraining #nycfitness #fitnessmotivation #personaltrainernyc"
+    }
+  ]
+}
