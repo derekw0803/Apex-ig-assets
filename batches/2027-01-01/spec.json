@@ -1,0 +1,165 @@
+{
+  "batch": "2027-01-01",
+  "account": "17841442290665242",
+  "posts": [
+    {
+      "id": 1,
+      "slot_et": "2027-01-07T06:45",
+      "type": "carousel",
+      "slides": [
+        {
+          "v": "cover",
+          "kicker": "Training basics | Men over 40",
+          "t": "Reps in reserve, explained",
+          "s": [
+            "How hard should a set feel?"
+          ]
+        },
+        {
+          "v": "tip",
+          "kicker": "Training basics | Men over 40",
+          "t": "What it means",
+          "s": [
+            "Reps in reserve = reps left in the tank",
+            "Stop the set before form breaks down",
+            "Ask: how many clean reps are left?"
+          ]
+        },
+        {
+          "v": "tip",
+          "kicker": "Training basics | Men over 40",
+          "t": "Why it helps",
+          "s": [
+            "Hard enough to build strength",
+            "Not so hard that form falls apart",
+            "Easier to repeat week after week"
+          ]
+        },
+        {
+          "v": "tip",
+          "kicker": "Training basics | Men over 40",
+          "t": "How to use it",
+          "s": [
+            "Most sets: stop with 2 to 3 left",
+            "Warm-up sets: leave plenty more",
+            "Adjust to how you feel today"
+          ]
+        },
+        {
+          "v": "cta",
+          "kicker": "Apex Fitness NYC",
+          "t": "Want a plan built for your body?",
+          "s": [
+            "Coaching for men 40+, online and in NYC."
+          ]
+        }
+      ],
+      "alt": "Carousel: reps in reserve explained - what it means, why it helps, and how to use it to pick the effort for each set.",
+      "caption": "How hard should a set actually feel? Most guys either coast or grind every rep to failure.\n\nA simple tool: reps in reserve (RIR). It is the number of clean reps you could still do when you stop the set.\n\n- Most working sets: stop with about 2 to 3 reps left.\n- Warm-up sets: leave plenty more in the tank.\n- Adjust to how you feel today. Good form first.\n\nSave this for your next session.\n\nGeneral fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant a plan that sets the effort for you? DM \"APEX\".\n\n#over40fitness #mensfitness #strengthtraining #repsinreserve #nycfitness #personaltrainernyc #fitnessover40"
+    },
+    {
+      "id": 2,
+      "slot_et": "2027-01-09T08:43",
+      "type": "carousel",
+      "slides": [
+        {
+          "v": "cover",
+          "kicker": "How-to | Men over 40",
+          "t": "How to do a one-arm row",
+          "s": [
+            "A simple move for a stronger back."
+          ]
+        },
+        {
+          "v": "tip",
+          "kicker": "How-to | Men over 40",
+          "t": "1. Set up",
+          "s": [
+            "Hand and knee on a bench",
+            "Other foot on the floor",
+            "Back flat, neck long"
+          ]
+        },
+        {
+          "v": "tip",
+          "kicker": "How-to | Men over 40",
+          "t": "2. Pull",
+          "s": [
+            "Pull your elbow toward your hip",
+            "Keep your shoulders square",
+            "Pause briefly at the top"
+          ]
+        },
+        {
+          "v": "tip",
+          "kicker": "How-to | Men over 40",
+          "t": "3. Lower",
+          "s": [
+            "Lower the weight slowly",
+            "Let your arm fully extend",
+            "Do not twist to lift it"
+          ]
+        },
+        {
+          "v": "tip",
+          "kicker": "How-to | Men over 40",
+          "t": "4. Reps",
+          "s": [
+            "8 to 12 reps each side",
+            "Pick a weight you control",
+            "Try 3 sets"
+          ]
+        },
+        {
+          "v": "cta",
+          "kicker": "Apex Fitness NYC",
+          "t": "Want a coach to check your form?",
+          "s": [
+            "Coaching for men 40+, online and in NYC."
+          ]
+        }
+      ],
+      "alt": "Carousel: how to do a one-arm dumbbell row - set up on a bench with a flat back, pull the elbow toward the hip, lower slowly, and do 8 to 12 reps each side.",
+      "caption": "The one-arm row is one of the best ways to train your back, and it is easy to learn.\n\n1. One hand and same-side knee on a bench, other foot on the floor, back flat.\n2. Pull your elbow toward your hip, shoulders square, pause at the top.\n3. Lower slowly until your arm is fully extended. Do not twist.\n4. 8 to 12 reps each side, about 3 sets, with a weight you control.\n\nSave this for your next back day.\n\nGeneral fitness info, not medical advice. Check with your doctor if you have pain or a health condition.\n\nWant a coach to check your form? DM \"APEX\".\n\n#over40fitness #mensfitness #onearmrow #strengthtraining #backworkout #nycfitness #personaltrainernyc"
+    },
+    {
+      "id": 3,
+      "slot_et": "2027-01-11T12:15",
+      "type": "image",
+      "slides": [
+        {
+          "v": "single",
+          "kicker": "Apex Fitness NYC",
+          "t": "Earn every rep.",
+          "s": [
+            "No shortcuts. No age limit.",
+            "Show up this week and train with purpose."
+          ]
+        }
+      ],
+      "alt": "Text graphic: Earn every rep. No shortcuts. No age limit. Show up this week and train with purpose.",
+      "caption": "Earn every rep.\n\nThere is no shortcut to getting stronger, and no age limit on doing it. What works is simple: show up, train with purpose, and repeat.\n\nStrength has no age limit.\n\nReady to build a routine that fits your life? DM \"APEX\".\n\n#strengthhasnoagelimit #over40fitness #mensfitness #nycfitness #consistency #personaltrainernyc #strengthtraining"
+    },
+    {
+      "id": 4,
+      "slot_et": "2027-01-12T18:47",
+      "type": "image",
+      "slides": [
+        {
+          "v": "single",
+          "kicker": "Quick poll",
+          "t": "Where do you train?",
+          "s": [
+            "1  Commercial gym",
+            "2  Home",
+            "3  Outdoors",
+            "4  Not training yet",
+            "Comment 1, 2, 3, or 4."
+          ]
+        }
+      ],
+      "alt": "Poll graphic: Where do you train? 1 Commercial gym, 2 Home, 3 Outdoors, 4 Not training yet. Comment 1, 2, 3, or 4.",
+      "caption": "Quick one: where do you do most of your training right now?\n\n1 - Commercial gym\n2 - Home\n3 - Outdoors\n4 - Not training yet\n\nComment 1, 2, 3, or 4 and I'll share ideas that fit your setup.\n\n#over40fitness #mensfitness #strengthtraining #nycfitness #homeworkout #personaltrainernyc"
+    }
+  ]
+}
